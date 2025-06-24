@@ -1,6 +1,6 @@
-# AndroidNotificationShowcase
+# rpldf
 
-[![CircleCI](https://circleci.com/gh/kobakei/AndroidNotificationShowcase.svg?style=svg)](https://circleci.com/gh/kobakei/AndroidNotificationShowcase)
+[![CircleCI](https://circleci.com/gh/kobakei/rpldf.svg?style=svg)](https://circleci.com/gh/kobakei/rpldf)
 
 DroidKaigi 2018の講演[「開発者が知っておきたい通知の歴史」](https://speakerdeck.com/kobakei/kai-fa-zhe-gazhi-tuteokitaitong-zhi-falseli-shi)のサンプルコードです。
 
