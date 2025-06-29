@@ -1,4 +1,4 @@
-# rpldf
+# LineBotForGPTCore
 
 [![CircleCI](https://circleci.com/gh/kobakei/rpldf.svg?style=svg)](https://circleci.com/gh/kobakei/rpldf)
 
